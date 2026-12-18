@@ -2,6 +2,10 @@
 
 Deterministic CI regression gate for local OpenAI-compatible LLM inference servers (`oMLX`, `llama-server`, `vLLM`, `TensorFold`). Fails closed (`exit 1`) if decode `tok/s`, wall-clock latency, or strict JSON schema compliance regresses past your thresholds.
 
+![llm-bench-ci Obsidian & Sapphire Overview](./docs/preview.png)
+
+> **Want this on your own data?** Free hardware check: https://www.stevenkramp.de/check/?src=gh
+
 - **Full bare-metal reference data:** [Benchmark Data Pack v2 Explorer (258 Verified Rows)](https://www.stevenkramp.de/lab/benchmark-data-pack-v2/)
 
 ## Quick Start
