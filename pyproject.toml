@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-bench-ci"
+version = "1.0.0"
+description = "Deterministic CI regression gate for local OpenAI-compatible LLM endpoints."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.13"
+authors = [{ name = "Steven Kramp" }]
+dependencies = []
+
+[project.urls]
+Homepage = "https://www.stevenkramp.de/lab/benchmark-data-pack-v2/"
+Repository = "https://github.com/SelfHostedSI/llm-bench-ci"
+
+[project.scripts]
+llm-bench-ci = "llm_bench_ci:main"
+[tool.setuptools]
+py-modules = ["llm_bench_ci"]
