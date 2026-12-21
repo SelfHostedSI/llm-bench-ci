@@ -175,7 +175,7 @@ def main(argv: list[str] | None = None) -> int:
             extra[k.strip()] = v.strip()
     try:
         res = run_ci_check(url=args.url, model=args.model, min_tok_s=args.min_tok_s, max_latency_s=args.max_latency_s, headers=extra)
-    except (ValueError, urllib.error.URLError, TimeoutError, json.JSONDecodeError) as exc:
+    except (ValueError, urllib.error.URLError, ConnectionError, TimeoutError, json.JSONDecodeError) as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 2
     print(json.dumps(res, indent=2))
